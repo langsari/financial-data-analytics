@@ -21,3 +21,6 @@ https://alphanet.global/deep-learning-for-algorithmic-trading-vs-alpha-mining/
 
 (ENG) Alpha-GPT: Human-AI Interactive Alpha Mining for Quantitative Investment 
 https://arxiv.org/html/2308.00016v2
+
+Gartnet Data Analytics
+https://www.rsm.global/southafrica/insights/consulting-insights/rise-ai-data-analytics
